@@ -1,0 +1,13 @@
+{
+  "name": "rice-anti-raid",
+  "version": "1.0.0",
+  "description": "Anti-raid / anti-nuke protection bot for Discord servers",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
