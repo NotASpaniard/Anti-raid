@@ -1,9 +1,3 @@
-# --- Nuker gốc: CHỈ giữ local để test, KHÔNG push lên GitHub ---
-/launch/
-/Launch.bat
-/package.json
-/README.md
-/config/
 
 # Chung
 node_modules/
